@@ -1,0 +1,715 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>New Ghosai Jewellers — 21K &amp; 22K Gold and Silver Jewellery, Moulvibazar</title>
+<meta name="description" content="New Ghosai Jewellers, Moulvibazar — 21 and 22 carat gold and silver jewellery, ready-made. Dreamy outfit with a touch of gold.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Work+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --maroon-deep:#2a0a0f;
+    --maroon-mid:#3f131b;
+    --maroon-panel:#4a1620;
+    --gold-antique:#b8912f;
+    --gold-bright:#e7c468;
+    --gold-line: rgba(231,196,104,0.35);
+    --ivory:#f3e9d2;
+    --ivory-dim: rgba(243,233,210,0.7);
+    --charcoal:#221512;
+    --copper:#9c5a3c;
+    --shadow: 0 10px 30px rgba(0,0,0,0.35);
+    --paper:#faf6ec;
+    --maroon-text:#6b1b28;
+  }
+
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    background:var(--maroon-deep);
+    color:var(--ivory);
+    font-family:'Work Sans', sans-serif;
+    font-weight:300;
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3, .display{
+    font-family:'Cinzel', serif;
+    letter-spacing:0.04em;
+    color:var(--gold-bright);
+    margin:0;
+  }
+  .tagline{
+    font-family:'Cormorant Garamond', serif;
+    font-style:italic;
+    color:var(--ivory-dim);
+  }
+  a{color:inherit; text-decoration:none;}
+  button{font-family:inherit; cursor:pointer;}
+  img,svg{display:block; max-width:100%;}
+  .wrap{max-width:1180px; margin:0 auto; padding:0 24px;}
+  ::selection{background:var(--gold-antique); color:var(--charcoal);}
+
+  /* focus visibility */
+  a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible{
+    outline:2px solid var(--gold-bright);
+    outline-offset:3px;
+  }
+
+  @media (prefers-reduced-motion: reduce){
+    *{animation-duration:0.01ms !important; animation-iteration-count:1 !important; transition-duration:0.01ms !important; scroll-behavior:auto !important;}
+  }
+
+  /* ---------- Ornamental kolka motif ---------- */
+  .kolka{width:34px; height:34px; fill:none; stroke:var(--gold-antique); stroke-width:2.2;}
+  .kolka.lg{width:56px; height:56px;}
+  .divider{
+    display:flex; align-items:center; justify-content:center; gap:16px;
+    margin:14px 0;
+  }
+  .divider .line{height:1px; width:70px; background:linear-gradient(90deg, transparent, var(--gold-line), transparent);}
+
+  /* ---------- Header ---------- */
+  header{
+    position:sticky; top:0; z-index:50;
+    background:rgba(42,10,15,0.92);
+    backdrop-filter:blur(6px);
+    border-bottom:1px solid var(--gold-line);
+  }
+  .nav{
+    display:flex; align-items:center; justify-content:space-between;
+    padding:14px 24px;
+  }
+  .brand{display:flex; align-items:center; gap:10px;}
+  .brand .name{font-size:1.05rem; font-weight:600;}
+  .logo-icon{height:34px; width:auto;}
+  .logo-full{width:min(220px, 60vw); height:auto; margin:0 auto;}
+  .nav-links{display:flex; align-items:center; gap:28px; font-size:0.85rem; letter-spacing:0.05em; text-transform:uppercase;}
+  .nav-links a{opacity:0.85; transition:opacity 0.2s;}
+  .nav-links a:hover{opacity:1; color:var(--gold-bright);}
+  .cart-btn{
+    position:relative; display:flex; align-items:center; gap:8px;
+    border:1px solid var(--gold-line); background:transparent; color:var(--ivory);
+    padding:8px 14px; border-radius:999px; font-size:0.85rem;
+  }
+  .cart-btn:hover{border-color:var(--gold-antique);}
+  .cart-count{
+    background:var(--gold-bright); color:var(--charcoal); font-weight:600;
+    border-radius:999px; min-width:18px; height:18px; font-size:0.7rem;
+    display:flex; align-items:center; justify-content:center; padding:0 4px;
+  }
+  .menu-toggle{display:none; background:none; border:none; color:var(--gold-bright); font-size:1.4rem;}
+
+  @media (max-width: 780px){
+    .nav-links{
+      position:fixed; inset:64px 0 auto 0; background:var(--maroon-deep);
+      flex-direction:column; align-items:flex-start; gap:0;
+      border-bottom:1px solid var(--gold-line);
+      transform:translateY(-120%); transition:transform 0.3s ease;
+      padding:8px 24px 18px;
+    }
+    .nav-links.open{transform:translateY(0);}
+    .nav-links a{padding:12px 0; width:100%; border-bottom:1px solid rgba(231,196,104,0.08);}
+    .menu-toggle{display:block;}
+  }
+
+  /* ---------- Hero ---------- */
+  .hero{
+    position:relative;
+    padding:90px 24px 70px;
+    text-align:center;
+    overflow:hidden;
+    background:
+      radial-gradient(ellipse at 50% -10%, rgba(184,145,47,0.18), transparent 60%),
+      var(--maroon-deep);
+  }
+  .hero-frame{
+    max-width:760px; margin:0 auto;
+    border:1px solid var(--gold-line);
+    padding:48px 28px;
+    position:relative;
+    animation:frameIn 1s ease both;
+  }
+  .hero-frame::before, .hero-frame::after{
+    content:'';
+    position:absolute; width:40px; height:40px;
+    border:1px solid var(--gold-antique);
+  }
+  .hero-frame::before{top:-1px; left:-1px; border-right:none; border-bottom:none;}
+  .hero-frame::after{bottom:-1px; right:-1px; border-left:none; border-top:none;}
+  @keyframes frameIn{from{opacity:0; transform:scale(0.97);} to{opacity:1; transform:scale(1);}}
+
+  .hero .kolka-row{display:flex; justify-content:center; gap:24px; margin-bottom:18px;}
+  .hero h1{
+    font-size:clamp(2rem, 5.5vw, 3.4rem);
+    line-height:1.15;
+    animation:shimmer 2.4s ease-in-out 0.4s both;
+  }
+  @keyframes shimmer{
+    0%{opacity:0; letter-spacing:0.15em;}
+    100%{opacity:1; letter-spacing:0.04em;}
+  }
+  .hero .tagline{display:block; font-size:clamp(1.1rem,2.6vw,1.5rem); margin-top:14px;}
+  .hero-cta{display:flex; gap:16px; justify-content:center; margin-top:34px; flex-wrap:wrap;}
+  .btn{
+    display:inline-block; padding:13px 30px; border-radius:2px;
+    font-size:0.82rem; letter-spacing:0.12em; text-transform:uppercase;
+    transition:all 0.25s ease;
+  }
+  .btn-gold{background:var(--gold-antique); color:var(--charcoal); border:1px solid var(--gold-antique); font-weight:600;}
+  .btn-gold:hover{background:var(--gold-bright); border-color:var(--gold-bright); transform:translateY(-2px);}
+  .btn-line{border:1px solid var(--gold-line); color:var(--ivory);}
+  .btn-line:hover{border-color:var(--gold-antique); color:var(--gold-bright);}
+
+  /* ---------- Purity strip ---------- */
+  .strip{
+    border-top:1px solid var(--gold-line); border-bottom:1px solid var(--gold-line);
+    background:var(--maroon-mid);
+    padding:16px 0;
+    text-align:center;
+    font-family:'Cinzel', serif;
+    font-size:0.78rem;
+    letter-spacing:0.18em;
+    color:var(--gold-antique);
+    text-transform:uppercase;
+  }
+  .strip span{margin:0 14px; color:var(--ivory-dim);}
+
+  /* ---------- Sections ---------- */
+  section{padding:80px 0;}
+  .section-head{text-align:center; max-width:620px; margin:0 auto 50px;}
+  .eyebrow{
+    font-size:0.75rem; letter-spacing:0.22em; text-transform:uppercase;
+    color:var(--copper); display:block; margin-bottom:10px;
+  }
+  .section-head h2{font-size:clamp(1.6rem, 3.5vw, 2.3rem);}
+  .section-head p{color:var(--ivory-dim); margin-top:14px; font-size:0.95rem;}
+
+  .reveal{opacity:0; transform:translateY(24px); transition:opacity 0.7s ease, transform 0.7s ease;}
+  .reveal.in{opacity:1; transform:translateY(0);}
+
+  /* ---------- Collection ---------- */
+  .filters{display:flex; gap:10px; justify-content:center; flex-wrap:wrap; margin-bottom:44px;}
+  .filter-btn{
+    background:transparent; border:1px solid var(--gold-line); color:var(--ivory-dim);
+    padding:8px 18px; border-radius:999px; font-size:0.78rem; letter-spacing:0.08em; text-transform:uppercase;
+    transition:all 0.2s;
+  }
+  .filter-btn:hover{border-color:var(--gold-antique); color:var(--ivory);}
+  .filter-btn.active{background:var(--gold-antique); border-color:var(--gold-antique); color:var(--charcoal); font-weight:600;}
+
+  .grid{
+    display:grid; grid-template-columns:repeat(auto-fill, minmax(240px, 1fr));
+    gap:26px;
+  }
+  .card{
+    background:linear-gradient(160deg, var(--maroon-panel), var(--maroon-mid));
+    border:1px solid var(--gold-line);
+    padding:28px 22px 22px;
+    text-align:center;
+    transition:transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+  }
+  .card:hover{transform:translateY(-6px); border-color:var(--gold-antique); box-shadow:var(--shadow);}
+  .card .icon-wrap{
+    width:78px; height:78px; margin:0 auto 18px;
+    border:1px solid var(--gold-line); border-radius:50%;
+    display:flex; align-items:center; justify-content:center;
+  }
+  .card .icon-wrap svg{width:40px; height:40px; stroke:var(--gold-bright); fill:none; stroke-width:1.6;}
+  .card h3{font-size:1.05rem; margin-bottom:6px;}
+  .card .meta{font-size:0.78rem; color:var(--ivory-dim); text-transform:uppercase; letter-spacing:0.06em; margin-bottom:10px;}
+  .card .desc{font-size:0.85rem; color:var(--ivory-dim); min-height:40px;}
+  .card .price-note{font-size:0.78rem; color:var(--gold-antique); margin:12px 0 16px; font-style:italic; font-family:'Cormorant Garamond', serif; font-size:0.95rem;}
+  .add-btn{
+    width:100%; padding:10px; background:transparent; border:1px solid var(--gold-antique);
+    color:var(--gold-bright); font-size:0.78rem; letter-spacing:0.1em; text-transform:uppercase;
+    transition:all 0.2s;
+  }
+  .add-btn:hover{background:var(--gold-antique); color:var(--charcoal);}
+  .add-btn.added{background:var(--gold-bright); color:var(--charcoal); border-color:var(--gold-bright);}
+
+  .catalog-note{
+    text-align:center; max-width:520px; margin:46px auto 0; font-size:0.82rem; color:var(--ivory-dim);
+    border-top:1px solid var(--gold-line); padding-top:22px;
+  }
+
+  /* ---------- About (light section) ---------- */
+  .about{
+    background:var(--paper);
+    color:var(--charcoal);
+    border-top:1px solid rgba(184,145,47,0.3);
+    border-bottom:1px solid rgba(184,145,47,0.3);
+  }
+  .about h3, .about-text h3{color:var(--maroon-text);}
+  .about-text p{color:rgba(34,21,18,0.72);}
+  .about-emblem{border-color:var(--gold-antique);}
+  .about-emblem::before{border-color:rgba(184,145,47,0.3);}
+  .about-emblem .logo-icon{height:78px; margin:0 auto;}
+  .proprietor{color:#8a6a1f; border-top-color:rgba(43,25,18,0.15);}
+  .proprietor span{color:rgba(34,21,18,0.55);}
+  .about-grid{display:grid; grid-template-columns:1fr 1.4fr; gap:50px; align-items:center;}
+  @media (max-width:780px){.about-grid{grid-template-columns:1fr;}}
+  .about-emblem{
+    aspect-ratio:1; border:1px solid var(--gold-antique); border-radius:50%;
+    display:flex; align-items:center; justify-content:center; margin:0 auto; max-width:260px;
+    position:relative;
+  }
+  .about-emblem::before{
+    content:''; position:absolute; inset:14px; border:1px solid var(--gold-line); border-radius:50%;
+  }
+  .about-emblem svg{width:90px; height:90px; stroke:var(--gold-bright); fill:none; stroke-width:1.4;}
+  .about-text h3{font-size:1.3rem; margin-bottom:14px;}
+  .about-text p{color:var(--ivory-dim); font-size:0.95rem; margin-bottom:14px;}
+  .proprietor{
+    margin-top:20px; padding-top:20px; border-top:1px solid var(--gold-line);
+    font-family:'Cinzel', serif; font-size:0.95rem; color:var(--gold-antique); letter-spacing:0.04em;
+  }
+  .proprietor span{display:block; font-family:'Work Sans',sans-serif; color:var(--ivory-dim); font-size:0.78rem; letter-spacing:0.1em; text-transform:uppercase; margin-top:4px;}
+
+  /* ---------- Visit (light section) ---------- */
+  #visit{background:var(--paper); color:var(--charcoal);}
+  #visit .section-head h2{color:var(--maroon-text);}
+  #visit .section-head p{color:rgba(34,21,18,0.65);}
+  .visit-grid{display:grid; grid-template-columns:repeat(3, 1fr); gap:24px;}
+  @media (max-width:780px){.visit-grid{grid-template-columns:1fr;}}
+  .visit-card{
+    border:1px solid rgba(184,145,47,0.35); padding:30px 24px; text-align:center;
+    background:#ffffff;
+    box-shadow:0 4px 18px rgba(43,25,18,0.06);
+  }
+  .visit-card svg{width:32px; height:32px; stroke:#8a6a1f; fill:none; stroke-width:1.6; margin:0 auto 16px;}
+  .visit-card h3{font-size:0.95rem; text-transform:uppercase; letter-spacing:0.1em; margin-bottom:12px; color:var(--maroon-text);}
+  .visit-card p, .visit-card a{font-size:0.9rem; color:rgba(34,21,18,0.7); display:block; margin-bottom:6px;}
+  .visit-card a:hover{color:#8a6a1f;}
+  .visit-card .btn{margin-top:14px;}
+  #visit .btn-line{border-color:rgba(184,145,47,0.5); color:var(--maroon-text);}
+  #visit .btn-line:hover{border-color:var(--gold-antique); color:#8a6a1f;}
+
+  /* ---------- Footer ---------- */
+  footer{padding:50px 24px 30px; text-align:center; border-top:1px solid var(--gold-line);}
+  footer .name{font-size:1.1rem; margin-bottom:8px;}
+  footer .fine{font-size:0.78rem; color:var(--ivory-dim); margin-top:18px;}
+
+  /* ---------- Cart drawer ---------- */
+  .overlay{
+    position:fixed; inset:0; background:rgba(0,0,0,0.55); z-index:90;
+    opacity:0; pointer-events:none; transition:opacity 0.3s ease;
+  }
+  .overlay.open{opacity:1; pointer-events:auto;}
+  .drawer{
+    position:fixed; top:0; right:0; height:100%; width:min(400px, 92vw);
+    background:var(--maroon-deep); border-left:1px solid var(--gold-line);
+    z-index:95; transform:translateX(100%); transition:transform 0.35s ease;
+    display:flex; flex-direction:column;
+  }
+  .drawer.open{transform:translateX(0);}
+  .drawer-head{
+    display:flex; align-items:center; justify-content:space-between;
+    padding:22px 24px; border-bottom:1px solid var(--gold-line);
+  }
+  .drawer-head h3{font-size:1.1rem;}
+  .close-btn{background:none; border:none; color:var(--gold-bright); font-size:1.4rem;}
+  .drawer-items{flex:1; overflow-y:auto; padding:18px 24px;}
+  .drawer-empty{color:var(--ivory-dim); font-size:0.9rem; text-align:center; margin-top:40px;}
+  .drawer-item{
+    display:flex; gap:14px; align-items:center; padding:14px 0;
+    border-bottom:1px solid rgba(231,196,104,0.12);
+  }
+  .drawer-item .icon-wrap{width:46px; height:46px; border:1px solid var(--gold-line); border-radius:50%; display:flex; align-items:center; justify-content:center; flex-shrink:0;}
+  .drawer-item .icon-wrap svg{width:24px; height:24px; stroke:var(--gold-bright); fill:none; stroke-width:1.6;}
+  .drawer-item .info{flex:1;}
+  .drawer-item .info h4{font-size:0.9rem; color:var(--ivory); font-weight:500; margin-bottom:2px;}
+  .drawer-item .info .meta{font-size:0.75rem; color:var(--ivory-dim);}
+  .qty-row{display:flex; align-items:center; gap:8px; margin-top:6px;}
+  .qty-row button{
+    width:22px; height:22px; border:1px solid var(--gold-line); background:none; color:var(--gold-bright);
+    border-radius:50%; font-size:0.85rem; line-height:1;
+  }
+  .qty-row span{font-size:0.85rem; min-width:16px; text-align:center;}
+  .remove-btn{background:none; border:none; color:var(--copper); font-size:0.75rem; text-decoration:underline; margin-left:auto;}
+  .drawer-foot{padding:20px 24px; border-top:1px solid var(--gold-line);}
+  .drawer-foot .btn{width:100%; text-align:center; margin-bottom:10px;}
+  .drawer-foot .fine{font-size:0.75rem; color:var(--ivory-dim); text-align:center;}
+
+  /* ---------- Modal ---------- */
+  .modal{
+    position:fixed; inset:0; z-index:110; display:flex; align-items:center; justify-content:center;
+    padding:20px; opacity:0; pointer-events:none; transition:opacity 0.3s ease;
+    background:rgba(0,0,0,0.6);
+  }
+  .modal.open{opacity:1; pointer-events:auto;}
+  .modal-box{
+    background:var(--maroon-mid); border:1px solid var(--gold-line);
+    max-width:440px; width:100%; padding:34px 28px; position:relative;
+    max-height:88vh; overflow-y:auto;
+  }
+  .modal-box h3{font-size:1.2rem; margin-bottom:6px;}
+  .modal-box p.sub{color:var(--ivory-dim); font-size:0.85rem; margin-bottom:24px;}
+  .field{margin-bottom:16px; text-align:left;}
+  .field label{display:block; font-size:0.75rem; letter-spacing:0.08em; text-transform:uppercase; color:var(--gold-antique); margin-bottom:6px;}
+  .field input, .field textarea{
+    width:100%; background:var(--maroon-deep); border:1px solid var(--gold-line); color:var(--ivory);
+    padding:11px 12px; font-family:inherit; font-size:0.9rem;
+  }
+  .field input:focus, .field textarea:focus{border-color:var(--gold-antique);}
+  .field textarea{resize:vertical; min-height:70px;}
+  .modal-close{position:absolute; top:16px; right:18px; background:none; border:none; color:var(--gold-bright); font-size:1.3rem;}
+  .modal-actions{margin-top:22px;}
+  .modal-actions .btn{width:100%; text-align:center; display:block; border:none;}
+  .modal-note{font-size:0.72rem; color:var(--ivory-dim); margin-top:14px; text-align:center;}
+
+  .toast{
+    position:fixed; bottom:24px; left:50%; transform:translateX(-50%) translateY(20px);
+    background:var(--gold-bright); color:var(--charcoal); padding:12px 22px; border-radius:4px;
+    font-size:0.85rem; font-weight:500; z-index:130; opacity:0; transition:all 0.3s ease; pointer-events:none;
+  }
+  .toast.show{opacity:1; transform:translateX(-50%) translateY(0);}
+</style>
+</head>
+<body>
+
+<!-- ============ HEADER ============ -->
+<header>
+  <div class="nav wrap">
+    <div class="brand">
+      <img src="logo-icon.png" alt="New Ghosai Jewellers" class="logo-icon">
+      <span class="name display">New Ghosai Jewellers</span>
+    </div>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">&#9776;</button>
+    <nav class="nav-links" id="navLinks">
+      <a href="#collection">Collection</a>
+      <a href="#about">Heritage</a>
+      <a href="#visit">Visit Us</a>
+      <button class="cart-btn" id="cartOpenBtn" aria-label="Open cart">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.6 13.4a2 2 0 0 0 2 1.6h9.8a2 2 0 0 0 2-1.6L23 6H6"/></svg>
+        Inquiry <span class="cart-count" id="cartCount">0</span>
+      </button>
+    </nav>
+  </div>
+</header>
+
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <div class="hero-frame">
+    <img src="logo-full.png" alt="New Ghosai Jewellers" class="logo-full">
+    <h1 style="position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0,0,0,0);">New Ghosai Jewellers</h1>
+    <span class="tagline">Dreamy outfit with a touch of gold</span>
+    <div class="hero-cta">
+      <a href="#collection" class="btn btn-gold">View Collection</a>
+      <a href="#visit" class="btn btn-line">Visit the Shop</a>
+    </div>
+  </div>
+</section>
+
+<div class="strip">
+  21 CARAT GOLD <span>&#10022;</span> 22 CARAT GOLD <span>&#10022;</span> SILVER JEWELLERY <span>&#10022;</span> READY-MADE, MOULVIBAZAR
+</div>
+
+<!-- ============ COLLECTION ============ -->
+<section id="collection">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">The Collection</span>
+      <h2>Ready-Made, Ready to Wear</h2>
+      <p>A sample of what you'll find in store. Every piece is ready-made in 21K or 22K gold and pure silver — ask in person for the full range and today's designs.</p>
+    </div>
+
+    <div class="filters reveal" id="filters"></div>
+    <div class="grid" id="productGrid"></div>
+
+    <p class="catalog-note reveal">Gold and silver prices change daily with the market. Weights shown are approximate — final price is confirmed against the day's rate when you inquire or visit.</p>
+  </div>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section class="about" id="about">
+  <div class="wrap about-grid">
+    <div class="about-emblem reveal">
+      <img src="logo-icon.png" alt="New Ghosai Jewellers emblem" class="logo-icon">
+    </div>
+    <div class="about-text reveal">
+      <span class="eyebrow">Our Heritage</span>
+      <h3>Crafted with a Goldsmith's Eye</h3>
+      <p>New Ghosai Jewellers has stood in the heart of Moulvibazar as a trusted name for fine gold and silver ornaments. Every piece that leaves our shelves is chosen and finished with the same care a family would want for its own daughters and sons.</p>
+      <p>We work only in 21 and 22 carat gold and genuine silver, keeping our collection ready-made so you can see, touch, and take home a piece the same day.</p>
+      <div class="proprietor">
+        Sanker Podo Sarker
+        <span>Proprietor</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ VISIT ============ -->
+<section id="visit">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Find Us</span>
+      <h2>Visit the Shop</h2>
+    </div>
+    <div class="visit-grid">
+      <div class="visit-card reveal">
+        <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+        <h3>Address</h3>
+        <p>M. Saifur Rahman Road<br>(Next to the Post Office)<br>Moulvibazar</p>
+        <a class="btn btn-line" style="display:inline-block; margin-top:8px;" href="https://www.google.com/maps/search/?api=1&query=New+Ghosai+Jewellers+M.+Saifur+Rahman+Road+Moulvibazar" target="_blank" rel="noopener">Get Directions</a>
+      </div>
+      <div class="visit-card reveal">
+        <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92Z"/></svg>
+        <h3>Call Us</h3>
+        <a href="tel:+8801712601375">01712-601375</a>
+        <a href="tel:+8801778908343">01778-908343</a>
+        <a class="btn btn-line" style="display:inline-block; margin-top:8px;" href="https://wa.me/8801712601375" target="_blank" rel="noopener">Message on WhatsApp</a>
+      </div>
+      <div class="visit-card reveal">
+        <svg viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3Z"/></svg>
+        <h3>Follow Us</h3>
+        <p>New Ghosai Jewellers</p>
+        <a class="btn btn-line" style="display:inline-block; margin-top:8px;" href="https://www.facebook.com/search/top?q=New%20Ghosai%20Jewellers" target="_blank" rel="noopener">Find us on Facebook</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="divider"><div class="line"></div><img src="logo-icon.png" alt="" class="logo-icon" style="height:28px;"><div class="line"></div></div>
+  <div class="name display">New Ghosai Jewellers</div>
+  <div class="tagline">Dreamy outfit with a touch of gold</div>
+  <div class="fine">M. Saifur Rahman Road, Next to the Post Office, Moulvibazar &nbsp;·&nbsp; 01712-601375 / 01778-908343<br>&copy; <span id="year"></span> New Ghosai Jewellers. Proprietor: Sanker Podo Sarker.</div>
+</footer>
+
+<!-- ============ CART DRAWER ============ -->
+<div class="overlay" id="overlay"></div>
+<div class="drawer" id="drawer">
+  <div class="drawer-head">
+    <h3 class="display" style="font-size:1.1rem;">Your Inquiry</h3>
+    <button class="close-btn" id="drawerClose" aria-label="Close cart">&times;</button>
+  </div>
+  <div class="drawer-items" id="drawerItems"></div>
+  <div class="drawer-foot">
+    <button class="btn btn-gold" id="checkoutBtn" style="border:none; width:100%;">Send Inquiry</button>
+    <p class="fine">We'll confirm exact pricing against today's gold rate when we reply.</p>
+  </div>
+</div>
+
+<!-- ============ MODAL ============ -->
+<div class="modal" id="modal">
+  <div class="modal-box">
+    <button class="modal-close" id="modalClose" aria-label="Close">&times;</button>
+    <h3 class="display">A Few Details</h3>
+    <p class="sub">We'll send your selection straight to the shop on WhatsApp.</p>
+    <div class="field">
+      <label for="custName">Your Name</label>
+      <input type="text" id="custName" placeholder="Enter your name">
+    </div>
+    <div class="field">
+      <label for="custPhone">Phone Number</label>
+      <input type="tel" id="custPhone" placeholder="e.g. 01XXXXXXXXX">
+    </div>
+    <div class="field">
+      <label for="custNote">Note (optional)</label>
+      <textarea id="custNote" placeholder="Preferred size, design details, delivery or pickup..."></textarea>
+    </div>
+    <div class="modal-actions">
+      <button class="btn btn-gold" id="sendWhatsapp" style="border:none;">Send via WhatsApp</button>
+    </div>
+    <p class="modal-note">Prefer to talk? Call 01712-601375 or 01778-908343 directly.</p>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script>
+document.getElementById('year').textContent = new Date().getFullYear();
+
+/* ---------- Icons per category ---------- */
+const icons = {
+  necklace: '<path d="M4 4c2 6 6 10 8 10s6-4 8-10"/><circle cx="12" cy="17" r="3.2"/>',
+  bangle: '<circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3.4"/>',
+  ring: '<circle cx="12" cy="15" r="6"/><path d="M9 9l3-6 3 6"/>',
+  bracelet: '<path d="M4 15a8 5 0 0 1 16 0"/><circle cx="6" cy="14" r="1.6"/><circle cx="10" cy="11.5" r="1.6"/><circle cx="14" cy="11.5" r="1.6"/><circle cx="18" cy="14" r="1.6"/>'
+};
+
+/* ---------- Catalog — edit this list to update what's available ---------- */
+const products = [
+  { id:1, name:'Gold Necklace', category:'necklace', metal:'21K / 22K Gold', desc:'Ready-made gold necklace, perfect for weddings and special occasions.', icon:'necklace' },
+  { id:2, name:'Gold Ring', category:'ring', metal:'21K / 22K Gold', desc:'Classic gold ring, ready to wear.', icon:'ring' },
+  { id:3, name:'Gold Bangles', category:'bangle', metal:'21K / 22K Gold', desc:'Solid gold bangles, available individually or in pairs.', icon:'bangle' },
+  { id:4, name:'Italian Bracelet', category:'bracelet', metal:'Italian Gold', desc:'Lightweight Italian-design bracelet with a modern finish.', icon:'bracelet' },
+  { id:5, name:'Italian Ring', category:'ring', metal:'Italian Gold', desc:'Delicate Italian-style ring for everyday elegance.', icon:'ring' },
+];
+
+const categories = [
+  { key:'all', label:'All' },
+  { key:'necklace', label:'Necklace' },
+  { key:'ring', label:'Rings' },
+  { key:'bangle', label:'Bangles' },
+  { key:'bracelet', label:'Italian Bracelet' },
+];
+
+let activeFilter = 'all';
+let cart = {}; // id -> qty
+
+/* ---------- Render filters ---------- */
+const filtersEl = document.getElementById('filters');
+categories.forEach(c => {
+  const btn = document.createElement('button');
+  btn.className = 'filter-btn' + (c.key === 'all' ? ' active' : '');
+  btn.textContent = c.label;
+  btn.dataset.key = c.key;
+  btn.addEventListener('click', () => {
+    activeFilter = c.key;
+    document.querySelectorAll('.filter-btn').forEach(b => b.classList.toggle('active', b.dataset.key === c.key));
+    renderProducts();
+  });
+  filtersEl.appendChild(btn);
+});
+
+/* ---------- Render products ---------- */
+const gridEl = document.getElementById('productGrid');
+function renderProducts(){
+  gridEl.innerHTML = '';
+  const list = products.filter(p => activeFilter === 'all' || p.category === activeFilter);
+  list.forEach(p => {
+    const card = document.createElement('div');
+    card.className = 'card reveal in';
+    card.innerHTML = `
+      <div class="icon-wrap"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">${icons[p.icon]}</svg></div>
+      <h3>${p.name}</h3>
+      <div class="meta">${p.metal}</div>
+      <div class="desc">${p.desc}</div>
+      <div class="price-note">Price as per today's gold rate</div>
+      <button class="add-btn" data-id="${p.id}">Add to Inquiry</button>
+    `;
+    gridEl.appendChild(card);
+  });
+  document.querySelectorAll('.add-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const id = Number(btn.dataset.id);
+      cart[id] = (cart[id] || 0) + 1;
+      updateCartUI();
+      showToast('Added to your inquiry list');
+      btn.textContent = 'Added ✓';
+      btn.classList.add('added');
+      setTimeout(() => { btn.textContent = 'Add to Inquiry'; btn.classList.remove('added'); }, 1200);
+    });
+  });
+}
+renderProducts();
+
+/* ---------- Cart drawer ---------- */
+const overlay = document.getElementById('overlay');
+const drawer = document.getElementById('drawer');
+const cartCount = document.getElementById('cartCount');
+const drawerItems = document.getElementById('drawerItems');
+
+function updateCartUI(){
+  const total = Object.values(cart).reduce((a,b) => a+b, 0);
+  cartCount.textContent = total;
+  drawerItems.innerHTML = '';
+  if(total === 0){
+    drawerItems.innerHTML = '<p class="drawer-empty">No items yet — browse the collection and add pieces you like.</p>';
+    return;
+  }
+  Object.entries(cart).forEach(([id, qty]) => {
+    const p = products.find(x => x.id === Number(id));
+    if(!p) return;
+    const item = document.createElement('div');
+    item.className = 'drawer-item';
+    item.innerHTML = `
+      <div class="icon-wrap"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" fill="none">${icons[p.icon]}</svg></div>
+      <div class="info">
+        <h4>${p.name}</h4>
+        <div class="meta">${p.metal}</div>
+        <div class="qty-row">
+          <button data-action="dec" data-id="${id}">&minus;</button>
+          <span>${qty}</span>
+          <button data-action="inc" data-id="${id}">+</button>
+          <button class="remove-btn" data-action="remove" data-id="${id}">Remove</button>
+        </div>
+      </div>
+    `;
+    drawerItems.appendChild(item);
+  });
+  drawerItems.querySelectorAll('button[data-action]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const id = btn.dataset.id;
+      const action = btn.dataset.action;
+      if(action === 'inc') cart[id]++;
+      if(action === 'dec'){ cart[id]--; if(cart[id] <= 0) delete cart[id]; }
+      if(action === 'remove') delete cart[id];
+      updateCartUI();
+    });
+  });
+}
+updateCartUI();
+
+function openDrawer(){ drawer.classList.add('open'); overlay.classList.add('open'); }
+function closeDrawer(){ drawer.classList.remove('open'); overlay.classList.remove('open'); }
+document.getElementById('cartOpenBtn').addEventListener('click', openDrawer);
+document.getElementById('drawerClose').addEventListener('click', closeDrawer);
+overlay.addEventListener('click', () => { closeDrawer(); closeModal(); });
+
+/* ---------- Modal / WhatsApp send ---------- */
+const modal = document.getElementById('modal');
+function openModal(){
+  const total = Object.values(cart).reduce((a,b) => a+b, 0);
+  if(total === 0){ showToast('Add at least one item first'); return; }
+  modal.classList.add('open');
+}
+function closeModal(){ modal.classList.remove('open'); }
+document.getElementById('checkoutBtn').addEventListener('click', openModal);
+document.getElementById('modalClose').addEventListener('click', closeModal);
+
+document.getElementById('sendWhatsapp').addEventListener('click', () => {
+  const name = document.getElementById('custName').value.trim();
+  const phone = document.getElementById('custPhone').value.trim();
+  const note = document.getElementById('custNote').value.trim();
+
+  if(!name || !phone){
+    showToast('Please add your name and phone number');
+    return;
+  }
+
+  let msg = `Hello New Ghosai Jewellers, I'd like to inquire about:%0A%0A`;
+  Object.entries(cart).forEach(([id, qty]) => {
+    const p = products.find(x => x.id === Number(id));
+    if(p) msg += `- ${p.name} (${p.metal}) x${qty}%0A`;
+  });
+  msg += `%0AName: ${encodeURIComponent(name)}%0APhone: ${encodeURIComponent(phone)}`;
+  if(note) msg += `%0ANote: ${encodeURIComponent(note)}`;
+
+  window.open(`https://wa.me/8801712601375?text=${msg}`, '_blank');
+  closeModal();
+  closeDrawer();
+  showToast('Opening WhatsApp with your inquiry...');
+});
+
+/* ---------- Toast ---------- */
+let toastTimer;
+function showToast(text){
+  const toast = document.getElementById('toast');
+  toast.textContent = text;
+  toast.classList.add('show');
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => toast.classList.remove('show'), 2600);
+}
+
+/* ---------- Mobile nav ---------- */
+const menuToggle = document.getElementById('menuToggle');
+const navLinks = document.getElementById('navLinks');
+menuToggle.addEventListener('click', () => navLinks.classList.toggle('open'));
+navLinks.querySelectorAll('a').forEach(a => a.addEventListener('click', () => navLinks.classList.remove('open')));
+
+/* ---------- Scroll reveal ---------- */
+const revealEls = document.querySelectorAll('.reveal');
+const io = new IntersectionObserver((entries) => {
+  entries.forEach(e => { if(e.isIntersecting) e.target.classList.add('in'); });
+}, { threshold: 0.15 });
+revealEls.forEach(el => io.observe(el));
+</script>
+</body>
+</html>
